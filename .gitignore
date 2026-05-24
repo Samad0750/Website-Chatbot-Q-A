@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Chroma persistence and local data
+chroma_db/
+data/
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Testing
+.pytest_cache/
